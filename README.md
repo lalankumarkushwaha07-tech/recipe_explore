@@ -1,7 +1,7 @@
 # Recipe Explorer
 
-- **Student name:** Your Name
-- **Student ID:** 00000000
+- **Student name:** Kushwaha Lalan kumar
+- **Student ID:** 2024691272
 - **App name:** Recipe Explorer
 - **Flutter version:** paste the first line of `flutter --version` here
 
