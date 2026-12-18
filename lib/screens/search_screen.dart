@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+
+       import 'package:flutter/material.dart';
 
 import '../models/meal.dart';
 import '../services/meal_api.dart';
@@ -57,16 +58,24 @@ class _SearchScreenState extends State<SearchScreen> {
             controller: _controller,
             textInputAction: TextInputAction.search,
             onSubmitted: (_) => _search(),
+            cursorColor: Colors.red,
             decoration: InputDecoration(
               hintText: 'Search meals, e.g. chicken',
-              prefixIcon: const Icon(Icons.search),
+              prefixIcon: const Icon(Icons.search, color: Colors.red),
               suffixIcon: IconButton(
                 tooltip: 'Clear',
                 icon: const Icon(Icons.clear),
                 onPressed: _clear,
               ),
-              border: OutlineInputBorder(
+              // Red border when the search box is not selected.
+              enabledBorder: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(12),
+                borderSide: const BorderSide(color: Colors.red),
+              ),
+              // Thicker red border while typing.
+              focusedBorder: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(12),
+                borderSide: const BorderSide(color: Colors.red, width: 2),
               ),
             ),
           ),
